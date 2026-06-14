@@ -1,0 +1,14 @@
+{
+  "name": "obsidian-browser-history-link-title",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Obsidian plugin to convert pasted URLs into Markdown links using browser history titles.",
+  "main": "src/main.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "build:dev": "node scripts/build-dev.js",
+    "build:release": "node scripts/build-release.js",
+    "test": "node --test",
+    "test:coverage": "node --experimental-test-coverage --test --test-coverage-exclude=vendor/** --test-coverage-lines=85 --test-coverage-branches=85 --test-coverage-functions=85"
+  }
+}
